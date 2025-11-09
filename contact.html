@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Coffee Bliss</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="src/css/vendor/bootstrap.css" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="src/css/pages/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAVBAR ===== -->
+  <header class="main-header shadow-hover">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">☕ Coffee Bliss</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="service.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="product.html">Products</a></li>
+            <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero contact-hero d-flex align-items-center justify-content-center text-center">
+    <div class="container">
+      <h1>Get in Touch</h1>
+      <p>We love to hear from our coffee lovers! Drop us a message or visit us at our café.</p>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact py-5">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- Contact Info -->
+        <div class="col-md-4">
+          <div class="contact-info shadow-hover p-4 text-center">
+            <h5>📍 Location</h5>
+            <p>123 Coffee Street, Bean City, Country</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="contact-info shadow-hover p-4 text-center">
+            <h5>📞 Phone</h5>
+            <p>+123 456 7890</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="contact-info shadow-hover p-4 text-center">
+            <h5>✉ Email</h5>
+            <p>info@coffeebliss.com</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4 mt-5">
+        <!-- Contact Form -->
+        <div class="col-md-6">
+          <form class="contact-form shadow-hover p-4">
+            <div class="mb-3">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" placeholder="Your Email" required>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="5" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-coffee w-100">Send Message</button>
+          </form>
+        </div>
+
+        <!-- Google Map -->
+        <div class="col-md-6">
+          <div class="map shadow-hover">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.123456789!2d-122.41941548468121!3d37.77492927975874!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085808c89abc123%3A0x123456abcdef!2sCoffee%20Shop!5e0!3m2!1sen!2sus!4v1600000000000!5m2!1sen!2sus" 
+              width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="main-footer">
+    <p>© 2025 Coffee Bliss. All Rights Reserved.</p>
+  </footer>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script src="src/js/vendor/jquery.js"></script>
+  <script src="src/js/vendor/bootstrap.js"></script>
+  <script src="src/js/pages/script.js"></script>
+
+</body>
+</html>
